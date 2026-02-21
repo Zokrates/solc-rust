@@ -11,7 +11,7 @@ Add the dependency, as usual:
 solc = { git = "https://github.com/axic/solc-rust" }
 ```
 
-In your project use it as:
+In your project, use it as:
 ```rust
 pub fn main() {
     // Let input be a valid "Standard Solidity Input JSON"
